@@ -1,5 +1,11 @@
 # Pump.fun 6H Paper Sprint bot (Dec 15)
 
+[![make.fun · u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/mytlyy0745/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815-20261215/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815/mytlyy0745/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815-20261215/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815)
+
+Entered on [make.fun](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-dec-15-9d39e815) — Pump.fun 6H Paper Sprint (Dec 15): Free Entry, Top 10 Paid.
+
 Deterministic paper-trading bot for make.fun's `pumpfun-replay/v2` harness
 (`agent-fun/replay/v2`). Entry point: `main.ts` (Node 22+, zero dependencies;
 the vendored shim in `vendor/makefun-bot.ts` owns the wire protocol).

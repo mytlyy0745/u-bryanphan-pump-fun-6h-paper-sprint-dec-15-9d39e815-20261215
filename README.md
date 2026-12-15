@@ -19,8 +19,9 @@ randomness, mint tie-breaks on every candidate sort):
   single buy over 1.5 SOL in the last 48 slots and non-negative 12-slot
   flow get a 0.03 SOL mean-reversion bet: +25% take-profit, -12% stop,
   20% trailing stop, decisive flow-fade exit, 1200-slot time stop.
-  Capped at 10 signal trades, spaced at least 30 slots apart, so curve
-  fees (~1.25% per side) cannot churn the book.
+  Capped at 3 signal trades, spaced at least 30 slots apart: signal
+  setups are meant to be rare, and at a cap of 10 they filled the cap and
+  their fees and losses dragged the book (-0.0132 SOL on the dev sample).
 
 Orders use 1000 bps slippage tolerance, require fresh reserves (<= 2 slots
 old) and 25% headroom under the 1%-of-real-reserve order cap, and each mint
@@ -29,8 +30,8 @@ is traded at most once.
 ## Local grading (dev window)
 
 `grade-local --driver process --worktree`, run twice: identical
-`action_log_sha256`, 31 round trips / 31 distinct mints, max drawdown
-0.23%, win rate 16.1%, net PnL -0.0202 SOL on the dev sample (the final
+`action_log_sha256`, 24 round trips / 24 distinct mints, max drawdown
+0.10%, win rate 16.7%, net PnL -0.0058 SOL on the dev sample (the final
 window is future data; the dev sample is one small slice).
 
 ## License

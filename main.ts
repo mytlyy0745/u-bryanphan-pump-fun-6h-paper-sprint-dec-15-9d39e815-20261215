@@ -34,7 +34,7 @@ const SIGNAL_TP = 1.25;
 const SIGNAL_SL = 0.88;
 const SIGNAL_TRAIL = 0.2;
 const SIGNAL_MAX_HOLD = 1200;
-const SIGNAL_MAX_TRADES = 10; // dev run v1: uncapped signals churned 53 round trips and fees ate the book
+const SIGNAL_MAX_TRADES = 3; // signals must stay rare: at cap 10 they filled the cap and lost -0.0132 SOL on dev; 3 keeps only the earliest, deepest setups
 const SIGNAL_MIN_GAP = 30; // slots between signal entries
 const SIGNAL_FADE_FLOW = -0.05; // only a decisive net-sell flow counts as a fade
 
